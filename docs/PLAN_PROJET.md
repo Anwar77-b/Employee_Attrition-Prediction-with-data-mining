@@ -128,6 +128,9 @@ Le numérotage des sections 4 et 7 était indicatif. Les prompts exécutés par 
 | 7 | `feature/gui-console-attrition` | #17 (mergée) | console RH huit écrans, `app/theme.py`, `docs/INTERFACE.md` | Anwar77-b |
 | 8 | `feature/technical-ml-core` | #18 (mergée) | `src/association_rules.py`, `src/drift.py`, Minkowski, `docs/ASSOCIATION_DRIFT.md` | Anwar77-b |
 | 9 | `feature/ui-association-drift` | #19 (mergée) | écrans 9 et 10, `docs/DEPLOIEMENT.md`, captures, tests | Anwar77-b |
+| 10 | `feature/git-traceability` | #20 (mergée) | `docs/TRACABILITE.md`, `docs/CHANGELOG.md`, `.github/PULL_REQUEST_TEMPLATE.md` | Anwar77-b |
+| 11 | `feature/documentation-report` | #21 (mergée) | rapport 2.0, `docs/ARCHITECTURE.md`, `docs/GRILLE_EVALUATION.md`, PDF régénérés | Anwar77-b |
+| 12 | `feature/traceability-pr20-pr21` | #22 (mergée) | registre complété #20/#21 et `v1.1.0` | Anwar77-b |
 
 Le registre exhaustif — branches, SHA de tête, SHA de merge et commits directs antérieurs — est tenu dans [`docs/TRACABILITE.md`](TRACABILITE.md). Le journal des versions est dans [`docs/CHANGELOG.md`](CHANGELOG.md).
 
@@ -151,6 +154,8 @@ Les PR #18 (technical ML core) et #19 (écrans association et drift) répondent
 aux manques techniques et d'interface. La présente documentation de traçabilité
 et le rapport étendu traitent les rubriques Git Traceability et Documentation.
 Le relevé de note effectif reste à confirmer par le professeur sur le nouveau SHA.
+
+Les PR #20, #21 et #22 ont ensuite été mergées sur `main` (`f80a5fe`) : le registre de traçabilité, le journal des versions, le rapport 2.0, l'architecture et la grille d'évaluation y sont intégrés. La note effective reste à confirmer par le professeur sur ce SHA.
 
 ---
 
