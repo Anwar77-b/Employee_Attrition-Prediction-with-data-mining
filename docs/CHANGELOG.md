@@ -8,19 +8,40 @@ Les références `#N` renvoient aux pull requests du dépôt de base
 
 ## [Unreleased]
 
+---
+
+## [1.1.0] - 2026-12-02
+
+Référence : `c5c2f69a60770d8c92917b5583df96b466080d06` (main après PR #21 ;
+PR #22 mergée ensuite sur `f80a5fe1f3fd81aff5811b005c0b2370993d911f`).
+
 ### Ajouté
 
-- `docs/TRACABILITE.md` : registre des pull requests, convention de commits et
-  rattachement des commits directs antérieurs.
-- `docs/CHANGELOG.md` : présent journal des modifications.
-- `.github/PULL_REQUEST_TEMPLATE.md` : checklist de revue (contrats ML, tests,
-  absence de suppression, anonymat).
+- PR #20 : `docs/TRACABILITE.md` (registre #1 à #21, SHA de tête/merge,
+  rattachement des commits directs antérieurs, convention de commits,
+  commandes d'audit), `docs/CHANGELOG.md`,
+  `.github/PULL_REQUEST_TEMPLATE.md` (checklist ML, tests, absence de
+  suppression, anonymat).
+- PR #21 : rapport scientifique version 2.0 (`docs/rapport/rapport.md`,
+  sections 10 à 12 : règles d'association, dérive PSI/KS, interface 10
+  écrans ; sous-section 6.3 Minkowski), `docs/ARCHITECTURE.md`,
+  `docs/GRILLE_EVALUATION.md`, régénération reproductible de
+  `docs/Rapport_MiniProject.pdf` et `docs/Rapport_Projet.pdf` (20 pages).
+- PR #22 : mise à jour du registre de traçabilité avec les PR #20 et #21
+  mergées et version `v1.1.0` recommandée.
 
 ### Modifié
 
-- `docs/PLAN_PROJET.md` : matrice de traçabilité actualisée avec les PR #16 à #19
-  et écart de notation courant.
-- `README.md` : liens vers la traçabilité et le journal des modifications.
+- `docs/PLAN_PROJET.md` : matrice de traçabilité #16 à #19, note obtenue
+  sur `22427b8b` (15,512/20) et écart par rubrique.
+- `README.md` : liens vers traçabilité, changelog, architecture et grille
+  d'évaluation ; références au rapport 2.0 et aux 93 tests verts.
+
+### Tests
+
+- `python -m pytest tests -q` : 93 tests verts.
+- `python scripts/generate_rapport.py` : PDF régénérés, 20 pages.
+- Aucun fichier supprimé ni renommé ; aucun contrat ML modifié.
 
 ---
 
