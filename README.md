@@ -81,6 +81,7 @@ L'interface Streamlit est livrée par son propriétaire (lot 6) : `streamlit run
 | [`scripts/export_hyperparameters.py`](scripts/export_hyperparameters.py) | Export lisible des meilleurs hyperparamètres → `docs/best_hyperparameters.json` |
 | [`app/Home.py`](app/Home.py) | Console Streamlit : 10 écrans (qualité, exploration, prédictions, performance, facteurs, règles d'association, drift, à propos) |
 | [`docs/INTERFACE.md`](docs/INTERFACE.md) | Guide utilisateur de la console, lancement, schéma CSV et limites éthiques |
+| [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) | Model card : usage prévu, données, métriques, limites et éthique |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Flux de données, rôles des dossiers, modules `src/` et contrats ML à préserver |
 | [`docs/GRILLE_EVALUATION.md`](docs/GRILLE_EVALUATION.md) | Correspondance critère d'évaluation → preuve → commande de reproduction |
 | `scripts/generate_figures.py`, `scripts/generate_notebooks.py` | Génération des livrables graphiques / notebooks |
