@@ -85,6 +85,7 @@ L'interface Streamlit est livrée par son propriétaire (lot 6) : `streamlit run
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Flux de données, rôles des dossiers, modules `src/` et contrats ML à préserver |
 | [`docs/GRILLE_EVALUATION.md`](docs/GRILLE_EVALUATION.md) | Correspondance critère d'évaluation → preuve → commande de reproduction |
 | `scripts/generate_figures.py`, `scripts/generate_notebooks.py` | Génération des livrables graphiques / notebooks |
+| [`docs/CAPTURES.md`](docs/CAPTURES.md) | Index des captures existantes et cartographie des 10 écrans de la console |
 
 Analyse des outliers détaillée dans [`docs/OUTLIERS.md`](docs/OUTLIERS.md), avec la comparaison graphique [`reports/figures/36_outliers_methodes.png`](reports/figures/36_outliers_methodes.png).
 
