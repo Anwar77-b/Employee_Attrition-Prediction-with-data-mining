@@ -26,7 +26,7 @@ indique où lire le travail et quelle commande le reproduit.
 | Règles d'association | 100 règles déterministes support/confiance/lift | `src/association_rules.py`, `results/association_rules.csv`, figure 43 |
 | Dérive | PSI et test KS sur les probabilités `Yes` | `src/drift.py`, `results/drift_report.csv`, figure 44 |
 | Distances | Euclidienne, Manhattan, Minkowski (`p = 3`), cosinus | `scripts/compare_minkowski.py`, `results/minkowski_comparison.csv` |
-| Tests | 93 tests verts sur `dbcddc5` | `python -m pytest tests -q` |
+| Tests | 93 tests verts sur `c5c2f69` (main `f80a5fe` après PR #22) | `python -m pytest tests -q` |
 
 Détail méthodologique : [`docs/METRIQUES.md`](METRIQUES.md),
 [`docs/OUTLIERS.md`](OUTLIERS.md), [`docs/CLUSTERING_AVANCE.md`](CLUSTERING_AVANCE.md),
@@ -46,7 +46,7 @@ Détail méthodologique : [`docs/METRIQUES.md`](METRIQUES.md),
 | Règles d'association | Écran filtrable, top lift | `app/pages/7_Regles_Association.py` |
 | Surveillance du drift | Badges PSI/KS, distributions | `app/pages/8_Surveillance_Drift.py` |
 | Tests d'interface | Smoke tests des pages et contrats de résultats | `tests/test_app_smoke.py` |
-| Preuves visuelles | Captures des écrans | `docs/captures/01_*.png` à `08_*.png` |
+| Preuves visuelles | Captures des écrans | `docs/captures/07_regles_association.png` et `docs/captures/08_surveillance_drift.png` (2 captures existantes ; les autres écrans sont couverts par `tests/test_app_smoke.py` et `docs/INTERFACE.md`) |
 | Guide utilisateur et déploiement | Lancement, schéma CSV, limites | [`docs/INTERFACE.md`](INTERFACE.md), [`docs/DEPLOIEMENT.md`](DEPLOIEMENT.md) |
 
 ---
@@ -56,7 +56,7 @@ Détail méthodologique : [`docs/METRIQUES.md`](METRIQUES.md),
 | Critère | Preuve dans le dépôt | Fichier / commande |
 |---|---|---|
 | Branche par lot | Une branche `feature/*` par livraison | `git branch -r` |
-| Pull request par lot | PR #1 à #19 vers `Anwar77-b:main` | `docs/TRACABILITE.md` §4 |
+| Pull request par lot | PR #1 à #22 vers `Anwar77-b:main` (#2 fermée sans merge ; registre détaillé dans `docs/TRACABILITE.md` §4) | `docs/TRACABILITE.md` §4 |
 | SHA de tête et de merge | Colonnes `head` et `merge` du registre | `docs/TRACABILITE.md` §4 |
 | Commits de merge ancêtres de `main` | Contrôle `git merge-base --is-ancestor` | `docs/TRACABILITE.md` §4 |
 | Convention de commits | `<type>: <description>` | [`CONTRIBUTING.md`](../CONTRIBUTING.md), `docs/TRACABILITE.md` §3 |
