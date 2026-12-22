@@ -18,8 +18,8 @@ et [`docs/CHANGELOG.md`](CHANGELOG.md).
 |---|---|
 | Dépôt de base | `https://github.com/Anwar77-b/Employee_Attrition-Prediction-with-data-mining` |
 | Branche protégée | `main` |
-| Dernier commit d'intégration documenté | `dbcddc50ae6cc21ab564bfe061fa41af2aac855b` |
-| Date du dernier merge documenté | 2026-11-30 |
+| Dernier commit d'intégration documenté | `c5c2f69a60770d8c92917b5583df96b466080d06` |
+| Date du dernier merge documenté | 2026-12-02 |
 | Remote de travail recommandé | `upstream` = dépôt de base, `origin` = fork personnel |
 | Commande de vérification du SHA | `git rev-parse HEAD` |
 
@@ -89,6 +89,12 @@ commit d'intégration dans `main`.
 | #17 | 2026-11-27 | Venom-yk | `feature/gui-console-attrition` | `9d78456` | `22427b8` | console RH, 8 écrans |
 | #18 | 2026-11-30 | Venom-yk | `feature/technical-ml-core` | `752c6da` | `50b9cb5` | association, drift, Minkowski |
 | #19 | 2026-11-30 | HABIBMohamed-0329 | `feature/ui-association-drift` | `0c77ea9` | `dbcddc5` | écrans association et drift |
+| #20 | 2026-12-02 | 7XM-MH | `feature/git-traceability` | `f808828` | `1038d7f` | registre des PR, changelog et modèle de revue |
+| #21 | 2026-12-02 | 7XM-MH | `feature/documentation-report` | `2550525` | `c5c2f69` | rapport 2.0, architecture et grille d'évaluation |
+
+Les SHA complets des deux dernières intégrations sont :
+`1038d7f1be65d80b7493bbb15fd248308b628939` (#20) et
+`c5c2f69a60770d8c92917b5583df96b466080d06` (#21).
 
 Contrôle de cohérence : chaque `merge` de la colonne précédente doit être un
 ancêtre de `main` :
@@ -133,13 +139,14 @@ Depuis la PR #9, chaque livraison passe par une branche et une PR distinctes.
 
 | Version | Référence | Contenu |
 |---|---|---|
-| `v1.0.0` (recommandée) | `dbcddc5` | technical ML core, UI 10 écrans, rapport et tests |
+| `v1.0.0` | `dbcddc5` | technical ML core, UI 10 écrans, rapport et tests |
+| `v1.1.0` (recommandée) | `c5c2f69` | traçabilité Git, rapport 2.0, architecture et grille d'évaluation |
 
 La création d'un tag annoté relève du propriétaire du dépôt de base :
 
 ```bash
-git tag -a v1.0.0 dbcddc5 -m "Livraison académique 2026/2027"
-git push upstream v1.0.0
+git tag -a v1.1.0 c5c2f69 -m "Livraison académique 2026/2027 - version 1.1.0"
+git push upstream v1.1.0
 ```
 
 Aucun tag n'est créé par une pull request : les tags ne font pas partie du diff.
